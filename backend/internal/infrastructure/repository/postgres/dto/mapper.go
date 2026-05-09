@@ -38,7 +38,7 @@ func ToOrderModel(e entity.Order) OrderModel {
 }
 
 func ToItemModels(orderUID string, items []entity.Item) []ItemModel {
-	var result []ItemModel
+	result := make([]ItemModel, 0, len(items))
 	for _, i := range items {
 		result = append(result, ItemModel{
 			OrderUID:    orderUID,
@@ -59,7 +59,7 @@ func ToItemModels(orderUID string, items []entity.Item) []ItemModel {
 }
 
 func ToOrderEntity(order OrderModel, items []ItemModel) entity.Order {
-	var itemEntities []entity.Item
+	itemEntities := make([]entity.Item, 0, len(items))
 	for _, item := range items {
 		itemEntities = append(itemEntities, entity.Item{
 			ChrtID:      item.ChrtID,

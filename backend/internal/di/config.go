@@ -84,7 +84,7 @@ func mustGetEnvInt(key string) int {
 
 func parseBrokers(raw string) []string {
 	parts := strings.Split(raw, ",")
-	var brokers []string
+	brokers := make([]string, 0, len(parts))
 	for _, b := range parts {
 		b = strings.TrimSpace(b)
 		if b != "" {

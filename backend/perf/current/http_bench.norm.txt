@@ -1,0 +1,35 @@
+goos: windows
+goarch: amd64
+pkg: github.com/zmskv/order-service/internal/di
+BenchmarkHTTPServerOrderLookupHit-32              	  716721	      1399 ns/op	    4061 B/op	      13 allocs/op
+BenchmarkHTTPServerOrderLookupHit-32              	  865587	      1350 ns/op	    4061 B/op	      13 allocs/op
+BenchmarkHTTPServerOrderLookupHit-32              	  940526	      1471 ns/op	    4061 B/op	      13 allocs/op
+BenchmarkHTTPServerOrderLookupHit-32              	  756939	      1645 ns/op	    4061 B/op	      13 allocs/op
+BenchmarkHTTPServerOrderLookupHit-32              	  752444	      1682 ns/op	    4061 B/op	      13 allocs/op
+BenchmarkHTTPServerOrderLookupHit-32              	  783300	      1689 ns/op	    4061 B/op	      13 allocs/op
+BenchmarkHTTPServerOrderLookupHit-32              	  779518	      1659 ns/op	    4061 B/op	      13 allocs/op
+BenchmarkHTTPServerOrderLookupHit-32              	  762562	      1660 ns/op	    4061 B/op	      13 allocs/op
+BenchmarkHTTPServerOrderLookupHit-32              	  759883	      1699 ns/op	    4061 B/op	      13 allocs/op
+BenchmarkHTTPServerOrderLookupHit-32              	  799669	      1684 ns/op	    4061 B/op	      13 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	 2170381	       520.7 ns/op	    1089 B/op	      11 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	 2244864	       542.9 ns/op	    1089 B/op	      11 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	 2119834	       567.5 ns/op	    1089 B/op	      11 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	 2214188	       555.8 ns/op	    1089 B/op	      11 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	 2051580	       533.8 ns/op	    1089 B/op	      11 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	 2048272	       614.8 ns/op	    1089 B/op	      11 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	 2252884	       547.4 ns/op	    1089 B/op	      11 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	 2185542	       569.6 ns/op	    1089 B/op	      11 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	 2188117	       572.6 ns/op	    1089 B/op	      11 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	 2269342	       547.3 ns/op	    1089 B/op	      11 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	 1980844	       634.8 ns/op	    1169 B/op	      12 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	 1811276	       652.2 ns/op	    1169 B/op	      12 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	 1745188	       651.1 ns/op	    1169 B/op	      12 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	 1866735	       646.7 ns/op	    1169 B/op	      12 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	 1835446	       623.5 ns/op	    1169 B/op	      12 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	 1865394	       658.4 ns/op	    1169 B/op	      12 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	 1982522	       657.6 ns/op	    1169 B/op	      12 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	 1968500	       611.2 ns/op	    1169 B/op	      12 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	 1830003	       657.9 ns/op	    1169 B/op	      12 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	 1852996	       644.8 ns/op	    1169 B/op	      12 allocs/op
+PASS
+ok  	github.com/zmskv/order-service/internal/di	49.153s

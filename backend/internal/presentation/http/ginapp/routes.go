@@ -22,6 +22,8 @@ func InitRoutes(r *gin.Engine, orderService interfaces.OrderService, logger *zap
 		MaxAge:           12 * time.Hour,
 	}))
 
+	registerPprofRoutes(r)
+
 	orderHandler := handlers.NewOrderHandler(orderService, logger)
 	r.GET("/swagger/*any", ginSwagger.WrapHandler(swaggerFiles.Handler))
 

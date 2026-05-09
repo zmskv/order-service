@@ -122,7 +122,8 @@ func loadCacheFromDB(ctx context.Context, c *Container) error {
 }
 
 func InitHTTPServer(cfg HTTPConfig, orderService interfaces.OrderService, logger *zap.Logger) *http.Server {
-	router := gin.Default()
+	router := gin.New()
+	router.Use(gin.Recovery())
 	ginapp.InitRoutes(router, orderService, logger)
 
 	addr := fmt.Sprintf("%s:%s", cfg.Host, cfg.Port)

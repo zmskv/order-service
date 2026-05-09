@@ -35,15 +35,16 @@ func (r *InMemoryRepository) Save(ctx context.Context, order entity.Order) error
 func (r *InMemoryRepository) Get(ctx context.Context, uid string) (entity.Order, error) {
 	order, ok := r.cache.Get(uid)
 	if !ok {
-		r.logger.Info("Order not found in cache", zap.String("order_uid", uid))
+		r.logger.Debug("order not found in cache", zap.String("order_uid", uid))
 		return entity.Order{}, ErrOrderNotFound
 	}
 	return order, nil
 }
 
 func (r *InMemoryRepository) GetAll(ctx context.Context) ([]entity.Order, error) {
-	var orders []entity.Order
-	for _, key := range r.cache.Keys() {
+	keys := r.cache.Keys()
+	orders := make([]entity.Order, 0, len(keys))
+	for _, key := range keys {
 		order, ok := r.cache.Get(key)
 		if !ok {
 			continue

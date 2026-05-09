@@ -8,5 +8,6 @@ type ErrorResponse struct {
 }
 
 func NewErrorResponse(c *gin.Context, code int, message string) {
-	c.AbortWithStatusJSON(code, ErrorResponse{Status: "error", Message: message})
+	c.Abort()
+	writeJSON(c, code, ErrorResponse{Status: "error", Message: message})
 }

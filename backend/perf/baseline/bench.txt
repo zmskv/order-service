@@ -1,0 +1,18 @@
+goos: windows
+goarch: amd64
+pkg: github.com/zmskv/order-service/internal/application
+cpu: AMD Ryzen 9 9950X 16-Core Processor            
+BenchmarkOrderServiceGetByIDCacheHit-32    	20482674	        58.32 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOrderServiceGetByIDCacheHit-32    	20591666	        58.58 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOrderServiceGetByIDCacheHit-32    	20285792	        58.63 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOrderServiceGetByIDCacheHit-32    	20265442	        58.67 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOrderServiceGetByIDCacheHit-32    	20460183	        59.11 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOrderServiceGetByIDCacheHit-32    	20725029	        59.81 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOrderServiceGetByIDCacheHit-32    	20825812	        59.74 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOrderServiceGetByIDCacheHit-32    	20847230	        57.67 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOrderServiceGetByIDCacheHit-32    	20487884	        57.85 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOrderServiceGetByIDCacheHit-32    	20711758	        59.43 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	github.com/zmskv/order-service/internal/application	12.705s
+PASS
+ok  	github.com/zmskv/order-service/internal/di	0.021s

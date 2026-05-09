@@ -1,0 +1,8 @@
+goos: windows
+goarch: amd64
+pkg: github.com/zmskv/order-service/internal/di
+BenchmarkHTTPServerOrderLookupHit-32              	  375313	      2896 ns/op	    4331 B/op	      24 allocs/op
+BenchmarkHTTPServerOrderLookupNotFound-32         	  965996	      1245 ns/op	    1354 B/op	      22 allocs/op
+BenchmarkHTTPServerOrderLookupInternalError-32    	  952993	      1299 ns/op	    1434 B/op	      23 allocs/op
+PASS
+ok  	github.com/zmskv/order-service/internal/di	3.625s
